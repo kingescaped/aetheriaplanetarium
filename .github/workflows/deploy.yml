@@ -38,6 +38,10 @@ jobs:
 
       - name: Build production bundle
         run: npm run build
+        env:
+          # Địa chỉ Worker API: đặt trong Settings → Secrets and variables → Actions → Variables.
+          # Bỏ trống thì dùng giá trị mặc định trong src/config/firebaseConfig.ts.
+          VITE_CLOUDFLARE_API_BASE: ${{ vars.VITE_CLOUDFLARE_API_BASE }}
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

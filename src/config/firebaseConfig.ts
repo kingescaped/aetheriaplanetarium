@@ -17,6 +17,6 @@ export const FIREBASE_CONFIG = {
 
 export const CLOUDFLARE_API_BASE =
   import.meta.env?.VITE_CLOUDFLARE_API_BASE ||
-  'https://aetheria-planetarium-api.starwatch-lvq.workers.dev';
+  'https://aetheria-planetarium-api.kingescaped.workers.dev';
 
 export const ADMIN_EMAIL = 'admin@lvq.std';
